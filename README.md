@@ -37,6 +37,6 @@ src="https://img.shields.io/twitter/follow/NoeSourdes19?logo=twitter&style=for-t
 
 Last update on Wed Dec 16 2026
 
-**16 day before 2027 ⏱** days before new years
+**15 day before 2027 ⏱** days before new years
 
 🤖 This README.md is updated with wickedness, by Rabot ❤️
